@@ -1,0 +1,2 @@
+AI systems use algorithms. Algorithms make AI systems efficient.
+Data helps systems learn. Good data supports reliable AI.
